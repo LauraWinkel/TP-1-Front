@@ -1,10 +1,13 @@
 h1 {
     color: rgb(0, 0, 0);
     font-size: 24px;
+    display: flex;
+    justify-content: center;
 }
 h2 {
-    color: rgb(184, 30, 30);
+    color: rgb(0, 0, 0);
     font-size: 24px;
     display: flex;
     justify-content: center;
+    
 }
