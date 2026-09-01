@@ -1,4 +1,4 @@
-*{t
+*{
 margin: 0;
 padding: 0;
 box-sizing: 0;
@@ -7,7 +7,6 @@ box-sizing: 0;
 body{
     Display: Flex;
     flex-direction: column;
-    background-color: darkorchid;
 }
 
 .arco-zona{
@@ -32,7 +31,7 @@ body{
    padding: 3.5rem;
    display: flex;
    justify-content: space-evenly;
-   align-items:center;
+   align-items: flex-end;
 }
 
 .ataque-zona{
